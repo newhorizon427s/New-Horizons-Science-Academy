@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102b50">
+  <meta name="description" content="New Horizons Science Academy student, teacher, parent and administration portal.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <title>New Horizons Science Academy</title>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <img src="assets/icon.svg" alt="" class="brand-mark">
+        <div><strong>NEW HORIZONS</strong><span>SCIENCE ACADEMY</span></div>
+      </div>
+      <div class="tagline">A Promise for The Best Future</div>
+      <div class="role-switch">
+        <label for="roleSelect">Preview portal as</label>
+        <select id="roleSelect">
+          <option value="admin">Administrator</option>
+          <option value="teacher">Teacher</option>
+          <option value="student">Student</option>
+          <option value="parent">Parent</option>
+        </select>
+        <small>Demo mode · role switch is for preview only</small>
+      </div>
+      <nav id="nav"></nav>
+      <div class="sidebar-bottom">
+        <div class="help-card"><strong>Need assistance?</strong><span>newhorizon427s@gmail.com</span><span>+92 318 7217877</span></div>
+        <button class="btn btn-ghost full" id="installBtn" hidden>Install app</button>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="icon-btn mobile-menu" id="menuBtn" aria-label="Open menu">☰</button>
+        <div><span class="eyebrow" id="dateLabel">ACADEMY PORTAL</span><h1 id="pageTitle">Dashboard</h1></div>
+        <div class="top-actions"><span class="status-pill"><i></i> Demo workspace</span><div class="avatar" id="avatar">A</div></div>
+      </header>
+      <section class="content" id="content" aria-live="polite"></section>
+      <footer>© <span id="year"></span> New Horizons Science Academy <span>·</span> Gujrat, Punjab, Pakistan</footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

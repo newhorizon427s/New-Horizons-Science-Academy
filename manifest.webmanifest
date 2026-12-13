@@ -1,0 +1,17 @@
+{
+  "name": "New Horizons Science Academy",
+  "short_name": "New Horizons",
+  "description": "Academy management and online learning portal",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f7fb",
+  "theme_color": "#102b50",
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
